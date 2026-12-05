@@ -1,7 +1,5 @@
-[README (1).md](https://github.com/user-attachments/files/35900322/README.1.md)
-<div align="center">
-  <img src="./banner.png" alt="Ellen Silva - Systems Analysis & Development" width="100%" />
-</div>
+<img width="2736" height="912" alt="945735093_1694577745654572_4342943678435000872_n" src="https://github.com/user-attachments/assets/99480dbc-e2f4-40e9-9718-00c493ebc94c" />
+
 
 <br>
 
