@@ -51,7 +51,8 @@ I am a Systems Analysis and Development undergraduate at UNIP, transitioning int
 ### 🐍 Snake Game - Mint Edition
 
 <div align="center">
-  <img src="./snake-mint.gif" alt="Snake Game in Mint Green" width="65%" />
+ <img width="1024" height="576" alt="cobrinha" src="https://github.com/user-attachments/assets/bcb41489-c860-486d-85bc-8169df8fab54" />
+
 </div>
 
 ---
