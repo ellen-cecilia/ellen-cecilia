@@ -49,9 +49,11 @@ I am a Systems Analysis and Development undergraduate at UNIP, transitioning int
 
 
 ---
-🐍 Snake Game - Mint Edition
 
-
+### 🐍 Snake Game - Mint Edition
+<div align="center">
+  <img src="./snake-mint-v2.gif" alt="Snake Game Pixel Mint" width="100%" />
+</div>
 
 ---
 
