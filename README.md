@@ -20,7 +20,7 @@
 
 ---
 
-### 🤍 About Me
+### 💚 About Me
 
 I am a Systems Analysis and Development undergraduate at UNIP, transitioning into the technology field. My background in customer service, technical support, and daily PDV/CRM system operations taught me how to solve problems quickly, communicate clearly, and focus on the end-user experience. Currently, I am expanding my technical stack in Python, databases, and cybersecurity to build efficient, human-centered digital solutions.
 
