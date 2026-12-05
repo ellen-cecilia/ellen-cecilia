@@ -38,12 +38,14 @@ I am a Systems Analysis and Development undergraduate at UNIP, transitioning int
 
 ---
 
-### 📊 GitHub Stats
 
+### 📊 GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ellen-cecilia&show_icons=true&hide_border=true&count_private=true&bg_color=D8F3DC&title_color=2D6A4F&text_color=40916C&icon_color=52B788&border_color=B7E4C7" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ellen-cecilia&layout=compact&hide_border=true&bg_color=D8F3DC&title_color=2D6A4F&text_color=40916C&border_color=B7E4C7" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Python-95D5B2?style=for-the-badge&logo=python&logoColor=2D6A4F" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-95D5B2?style=for-the-badge&logo=mysql&logoColor=2D6A4F" alt="SQL" />
+  <img src="https://img.shields.io/badge/Systems_Analysis-D8F3DC?style=for-the-badge&logoColor=2D6A4F" alt="Systems Analysis" />
 </div>
+
 
 
 ---
